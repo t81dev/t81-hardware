@@ -19,7 +19,7 @@ t81-vm	T81VM (HanoiVM): Deterministic, balanced-ternary native virtual machine. 
 t81lib	t81lib – Balanced-ternary quantization and arithmetic core for AI and quant workloads in modern C++ and Python.	https://github.com/t81dev/t81lib	2026-11-29T21:15:20Z
 ternary	Ternary Quantization for LLMs: Implement balanced ternary (T3_K) weights for 2.63-bit quantization—the first working solution for modern large language models.	https://github.com/t81dev/ternary	2026-03-28T08:37:09Z
 ternary-delta	What ternary changes, what it doesn’t, and why now.	https://github.com/t81dev/ternary-delta	2026-02-16T14:00:38Z
-ternary-fabric	Ternary Fabric is a ternary-native memory and interconnect co-processor designed to accelerate AI and signal processing workloads. 	https://github.com/t81dev/ternary-fabric	2026-08-17T12:55:25Z
+ternary-fabric	Ternary Fabric is a ternary-native memory and interconnect co-processor designed to accelerate AI and signal processing workloads. 	https://github.com/t81dev/ternary-fabric	2026-12-12T01:11:35Z
 ternary-memory-research		https://github.com/t81dev/ternary-memory-research	2026-02-15T19:54:18Z
 ternary-pager	A user-space pager for falsifying ternary semantic compression	https://github.com/t81dev/ternary-pager	2026-02-08T22:50:23Z
 ternary-tools	file(1) of the ternary age — balanced-ternary-aware GGUF inspector and debugger in Rust	https://github.com/t81dev/ternary-tools	2026-03-04T02:40:36Z
