@@ -6,6 +6,7 @@ duotronic-thesis		https://github.com/t81dev/duotronic-thesis	2026-01-26T15:51:39
 duotronic-whitepaper	A formal proposal and reference semantics for a ternary logic coprocessor that augments binary systems.	https://github.com/t81dev/duotronic-whitepaper	2026-02-08T23:32:03Z
 Hanoi	Precursor Design	https://github.com/t81dev/Hanoi	2026-10-25T14:36:59Z
 llama.cpp	LLM inference in C/C++	https://github.com/t81dev/llama.cpp	2026-02-09T21:30:53Z
+t81-airlock-consumer	Minimal external T81 airlock consumer (t81>=4.0.0,<5.0.0)	https://github.com/t81dev/t81-airlock-consumer	2026-12-13T20:46:47Z
 t81-benchmarks	Rigorous comparisons: inference speed/memory/accuracy of T3_K vs Q4/Q5, simulated energy, crypto throughput, etc.	https://github.com/t81dev/t81-benchmarks	2026-11-01T18:57:57Z
 t81-constraints	Epistemic constraints, assumptions, and failure boundaries governing the t81dev research ecosystem.	https://github.com/t81dev/t81-constraints	2026-02-08T23:31:15Z
 t81-docs	Central hub with architecture overviews, installation guides, API references, visual explainers of balanced ternary, migration paths from binary, and a unified "getting started" for the whole stack.	https://github.com/t81dev/t81-docs	2026-02-09T01:58:00Z
